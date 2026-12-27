@@ -25,6 +25,6 @@ if (contactForm) {
       "Interest: " + data.get("interest") + "\n\n" +
       data.get("message")
     );
-    window.location.href = "mailto:hello@example.com?subject=" + subject + "&body=" + body;
+    window.location.href = "mailto:?subject=" + subject + "&body=" + body;
   });
 }

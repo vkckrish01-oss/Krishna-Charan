@@ -18,7 +18,7 @@ PROJECT PAGES
 IMPORTANT CUSTOMISATION
 1. Replace "Open Source Collective" with your organisation's official name.
 2. Replace the sample description and values with accurate details.
-3. Update hello@example.com in contact.html and js/main.js to your official email.
+3. The demo opens an unaddressed email draft. Set a recipient in js/main.js to receive enquiries.
 4. Replace sample event names and add real dates, venues and registration links.
 5. Replace the gallery colour tiles with photographs you own or have permission to use.
 6. Add your official logo in the header if available.
@@ -32,3 +32,6 @@ connect a backend service later (for example, Python Flask with a database).
 NOTE ABOUT THE REFERENCE
 The live reference site could not be inspected from this workspace. This is an original modern,
 responsive multi-page starter inspired by a student/community organisation website, not a pixel-perfect copy.
+
+Public website: https://krishna-charan-osc.greatknoll32.chatgpt.site
+Hosting is separate from GitHub. Republish the site after changing files.
